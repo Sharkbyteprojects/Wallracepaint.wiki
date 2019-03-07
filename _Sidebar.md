@@ -1,1 +1,1 @@
-POWERED BY [Sharkbyteprojects](http://services.sharkbyte.bplaced.net/?source=from_wiki_wallracepaint)
+POWERED BY [![Sharkbyteprojects](https://sharkbyteprojects.github.io/MatheMGv1installer-webpage/files/icon/sb.png)](http://services.sharkbyte.bplaced.net/?source=from_wiki_wallracepaint)
